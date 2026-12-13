@@ -37,6 +37,19 @@ PhishGuard analyzes website URLs and predicts whether they are **Legitimate** or
 | F1-Score | 92.40% |
 | ROC-AUC | 0.9925 |
 
+
+##  Model Evaluation
+
+### Confusion Matrix
+![Confusion Matrix](screenshots/confusion_matrix.png)
+
+### ROC Curve
+![ROC Curve](screenshots/roc_curve.png)
+
+##  Application Preview
+
+![PhishGuard Dashboard](screenshots/phishguard_dashboard.png)
+
 *Results are based on the model evaluation performed during development.*
 
 ## Technologies Used
