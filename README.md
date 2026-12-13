@@ -1,10 +1,10 @@
-# 🛡️ PhishGuard – Intelligent Phishing URL Detection System
+# PhishGuard – Intelligent Phishing URL Detection System
 
 An ML-powered web application that detects potentially malicious phishing URLs using Machine Learning and Natural Language Processing techniques.
 
 PhishGuard analyzes website URLs and predicts whether they are **Legitimate** or **Potentially Phishing**, providing probability scores and detailed prediction insights.
 
-## 🚀 Features
+##  Features
 
 - URL-based phishing detection.
 - Machine Learning classification using Logistic Regression.
@@ -15,7 +15,7 @@ PhishGuard analyzes website URLs and predicts whether they are **Legitimate** or
 - Detailed scan results.
 - Risk score visualization.
 
-## 🧠 Machine Learning Approach
+## Machine Learning Approach
 
 **Algorithm:** Logistic Regression
 
@@ -27,7 +27,7 @@ PhishGuard analyzes website URLs and predicts whether they are **Legitimate** or
 
 **Classification Threshold:** 0.251 (optimized using validation data).
 
-## 📊 Model Performance
+## Model Performance
 
 | Evaluation Metric | Result |
 |---|---:|
@@ -39,7 +39,7 @@ PhishGuard analyzes website URLs and predicts whether they are **Legitimate** or
 
 *Results are based on the model evaluation performed during development.*
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Scikit-learn
@@ -50,7 +50,7 @@ PhishGuard analyzes website URLs and predicts whether they are **Legitimate** or
 - Seaborn
 - Joblib
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 PhishGuard/
@@ -63,7 +63,7 @@ PhishGuard/
     └── phishing_url_detector.joblib
 ```
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
 ### 1. Clone the repository
 
@@ -114,11 +114,11 @@ The application will open in your browser.
 5. The optimized threshold determines the final classification.
 6. PhishGuard displays the prediction, confidence, and risk score.
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 PhishGuard is an educational machine-learning project. Its predictions are not a guarantee of website safety. Always verify website authenticity before entering sensitive information.
 
-## 👩‍💻 Author
+##  Author
 
 **Kaushini Dutta**
 
@@ -128,4 +128,4 @@ GitHub: [@kaushini0509](https://github.com/kaushini0509)
 
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!
+ If you find this project interesting, consider giving the repository a star!
